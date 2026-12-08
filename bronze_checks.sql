@@ -94,3 +94,15 @@ where prd_end_dt is null;
 
 
 select * from bronze.crm_prd_info;
+
+
+--sales details
+
+select nullif(sls_ship_dt, 0) as sls_ship_dt 
+from bronze.crm_sales_details
+where sls_ship_dt <= 0
+or sls_ship_dt != 8
+or sls_ship_dt > 20500101
+or sls_ship_dt < 19000101;
+
+select * from bronze.crm_sales_details;

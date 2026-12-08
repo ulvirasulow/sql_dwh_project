@@ -40,20 +40,6 @@ select count(*) from silver.crm_cust_info;
 
 
 -- silver crm_prd_info
-select 
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 select * from silver.crm_prd_info;
 
