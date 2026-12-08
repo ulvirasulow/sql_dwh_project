@@ -84,3 +84,29 @@ select * from silver.crm_prd_info;
 
 -- sls
 
+select
+sls_sales,
+sls_price,
+sls_quantity
+from silver.crm_sales_details
+where sls_sales != sls_price * sls_quantity
+or sls_sales <= 0 or sls_price <= 0 or sls_quantity <= 0
+or sls_sales is null or sls_price is null or sls_quantity is null;
+
+
+-- erp
+
+select *from silver.erp_cust_az12
+where bdate > getdate() or bdate < '1900-01-01';
+
+select distinct gen from silver.erp_cust_az12;
+
+
+
+select * from silver.erp_loc_101;
+select distinct cntry from silver.erp_loc_101;
+
+
+select
+*
+from silver.erp_px_cat_g1v2

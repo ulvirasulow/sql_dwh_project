@@ -105,4 +105,35 @@ or sls_ship_dt != 8
 or sls_ship_dt > 20500101
 or sls_ship_dt < 19000101;
 
-select * from bronze.crm_sales_details;
+
+
+select
+sls_sales,
+sls_price,
+sls_quantity,
+from bronze.crm_sales_details
+where sls_sales != sls_price * sls_quantity
+or sls_sales <= 0 or sls_price <= 0 or sls_quantity <= 0
+or sls_sales is null or sls_price is null or sls_quantity is null;
+
+
+
+select * from bronze.erp_cust_az12
+where bdate > getdate() or bdate < '1920-01-01';
+
+
+select
+cid
+from bronze.erp_loc_101;
+
+select distinct cntry from bronze.erp_loc_101;
+
+
+-- erp_px_cat_g1v2 table no need any transformation
+select
+id,
+cat,
+subcat,
+maintenance
+from bronze.erp_px_cat_g1v2
+

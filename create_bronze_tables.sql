@@ -1,8 +1,8 @@
-use master;
+--use master;
 
-create database DataWareHouse;
+--create database DataWareHouse;
 
-use DataWareHouse;
+--use DataWareHouse;
 
 create schema bronze;
 go
