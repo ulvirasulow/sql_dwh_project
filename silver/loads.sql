@@ -45,8 +45,8 @@ begin
 		*,
 		row_number() over (partition by cust_id order by cst_create_date desc) as last_flag
 		from bronze.crm_cust_info
-		where cust_id is not null)t
-	where last_flag = 1;
+		where cust_id is not null) as t
+	where t.last_flag = 1;
 
 
 	-- crm_prd_info
