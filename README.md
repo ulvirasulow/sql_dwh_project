@@ -43,6 +43,14 @@ sql_dwh_project/
 ├── gold/
 │   ├── gold_layer.sql
 │   └── gold_checks.sql
+├── source_crm/
+│   ├── cust_info.csv
+│   ├── prd_info.csv
+│   └── sales_details.csv
+├── source_erp/
+│   ├── CUST_AZ12.csv
+│   ├── LOC_A101.csv
+│   └── PX_CAT_G1V2.csv
 └── README.md
 ```
 
