@@ -77,6 +77,5 @@ The project includes SQL checks for duplicate records, missing values, invalid d
 
 **Note:** The source CSV files are not included in this project archive and must be supplied separately. The Bronze check script requires a syntax correction (a trailing comma before `FROM`) before running in full. The scripts have been reviewed but not executed against a live SQL Server instance.
 
-## Author
 
 Ulvi Rasulov
